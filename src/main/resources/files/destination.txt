@@ -1,0 +1,1 @@
+This a source file to test copy content file with FileChannel API.
